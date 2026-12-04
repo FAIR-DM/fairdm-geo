@@ -10,7 +10,7 @@ stratigraphy they are described with. Terms come from published controlled vocab
 
 ## Stack & commands
 
-- **Stack:** Python 3.13, Django 6.0, FairDM 0.3, django-controlled-vocabularies, uv-managed,
+- **Stack:** Python 3.13, Django 6.0, FairDM 0.9, django-controlled-vocabularies, uv-managed,
   hatchling build backend. GeoDjango: the tests need PostgreSQL with PostGIS and the GDAL, GEOS
   and PROJ libraries.
 - **Install:** `uv sync`

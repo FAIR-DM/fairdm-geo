@@ -23,4 +23,4 @@ The first release. fairdm-geo has not been published before.
 
 ### Requirements
 
-- Python 3.13, Django 6.0 and FairDM 0.3.
+- Python 3.13, Django 6.0 and FairDM 0.9 and django-controlled-vocabularies 0.4.

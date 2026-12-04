@@ -23,7 +23,7 @@ keywords = [
 # can import it.
 dependencies = [
     "django (>=6.0,<7.0)",
-    "django-controlled-vocabularies (>=0.3.1,<0.4.0)",
+    "django-controlled-vocabularies (>=0.4.1,<0.5.0)",
 ]
 classifiers = [
     "Development Status :: 2 - Pre-Alpha",
@@ -54,17 +54,14 @@ include = ["/fairdm_geo", "/README.md", "/LICENSE"]
 [dependency-groups]
 dev = [
     "mvp-shared[dev,test]",
-    "fairdm (>=0.3.0,<0.4.0)",
-    # The pre-commit docstring check runs pydoclint, which mvp-shared v0.6.0
-    # does not bundle.
-    "pydoclint>=0.10.1",
+    "fairdm (>=0.9.0,<0.10.0)",
 ]
 docs = [
     "fairdm-docs",
 ]
 
 [tool.uv.sources]
-mvp-shared = { git = "https://github.com/django-mvp/shared.git", tag = "v0.6.0" }
+mvp-shared = { git = "https://github.com/django-mvp/shared.git", tag = "v0.7.0" }
 fairdm-docs = { git = "https://github.com/FAIR-DM/fairdm-docs" }
 
 [tool.pytest.ini_options]

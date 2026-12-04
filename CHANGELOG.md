@@ -6,8 +6,6 @@ All notable changes to this project are recorded here. The format follows
 
 ## [Unreleased]
 
-## [v0.0.1] - 2026-12-04
-
 The first release. fairdm-geo has not been published before.
 
 ### Added

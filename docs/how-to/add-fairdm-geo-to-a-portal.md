@@ -5,7 +5,7 @@ portal that should hold geoscience samples.
 
 ## Before you start
 
-You need a FairDM 0.3 portal on Python 3.13 and Django 6.0. FairDM needs PostgreSQL with PostGIS.
+You need a FairDM 0.9 portal on Python 3.13 and Django 6.0. FairDM needs PostgreSQL with PostGIS.
 
 ## Steps
 

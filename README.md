@@ -63,7 +63,7 @@ needs no network access.
 
 - Python 3.13
 - Django 6.0
-- FairDM 0.3
+- FairDM 0.9
 - A PostgreSQL database with PostGIS, which FairDM requires
 
 ## Installation

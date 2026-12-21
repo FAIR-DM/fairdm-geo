@@ -1064,7 +1064,7 @@ wheels = [
 
 [[package]]
 name = "django-controlled-vocabularies"
-version = "0.4.1"
+version = "0.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "defusedxml" },
@@ -1072,9 +1072,9 @@ dependencies = [
     { name = "django-tomselect" },
     { name = "rdflib" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1b/dd/dc56b6866eb02662ee502059a3a93c92c1497216fc999a74bc06ef323068/django_controlled_vocabularies-0.4.1.tar.gz", hash = "sha256:393eb66bfe7a745fc4b0dd74de82c527452ef9f74fe6ff89970611686f88e8b2", size = 78512, upload-time = "2026-12-03T23:03:12.014Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/36/445c9dbe6a2ca798896f3870c50a443976a26df657a56d88b5a3ebfb5e9e/django_controlled_vocabularies-0.4.2.tar.gz", hash = "sha256:516416f2671e5727ad88e189685225b3d7bb7d59a7918b4e3d6f176edab6cca7", size = 78511, upload-time = "2026-12-14T06:14:56.372Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d6/2a/ef4b5679a76b7d89bddca4fb0b5c4a5be3495c8536fac7e16451d301291c/django_controlled_vocabularies-0.4.1-py3-none-any.whl", hash = "sha256:f37acae5e8afe5c8dda63a4691b28d31bca9c5c709fe2f4a041c1f44f4807793", size = 101661, upload-time = "2026-12-03T23:03:10.426Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/b4/399a656bdccda76bea1f43ba539025a21c52ec9bd6b61ecfe804c407a434/django_controlled_vocabularies-0.4.2-py3-none-any.whl", hash = "sha256:be30afcaf931de50468013fb1ad3bb35414f8ad85a689bb741db0e9890bffc07", size = 101661, upload-time = "2026-12-14T06:14:55.075Z" },
 ]
 
 [[package]]

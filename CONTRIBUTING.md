@@ -44,7 +44,7 @@ To run one file while you work, replace `pytest` with `pytest <path> -x`.
 
 5. Update the documentation in the same pull request if the change is visible to a developer who
    installs the package.
-6. Add a line to `CHANGELOG.md` if the change is visible to a developer who installs the package.
+6. Record the change as a file in `changelog.d/` if a user or a developer would notice it: run `uvx scriv create` and write one entry. Do not edit `CHANGELOG.md`; the release collects the files into it.
 7. Open a pull request that says what changed and why.
 
 To build the documentation site:
